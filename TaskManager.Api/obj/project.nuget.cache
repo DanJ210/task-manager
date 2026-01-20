@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "DZNniw9rBro=",
+  "success": true,
+  "projectFilePath": "m:\\source\\task-manager\\TaskManager.Api\\TaskManager.Api.csproj",
+  "expectedPackageFiles": [
+    "M:\\packages\\NuGet\\cache\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "M:\\packages\\NuGet\\cache\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
